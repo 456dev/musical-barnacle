@@ -14,7 +14,7 @@ if (window.location.hash == '#child') {
   });
 } else if (window.location.hash == "") {
   // Open child window
-  window.open('/#child');
+  window.open('/#child', "opened");
 
   //Go back to previous note page
   sleep(500).then(() => {
